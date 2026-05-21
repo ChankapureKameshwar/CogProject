@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\core",
+    "\\src\\app\\core\\guards",
+    "\\src\\app\\core\\interceptors",
+    "\\src\\app\\core\\models",
+    "\\src\\app\\core\\services",
+    "\\src\\app\\shared",
+    "\\src\\app\\shared\\components"
+  ],
+  "SelectedNode": "\\src\\app\\core\\guards\\auth.guard.ts",
+  "PreviewInSolutionExplorer": false
+}
